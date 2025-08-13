@@ -1,0 +1,24 @@
+{
+  "name": "react-native-login-template",
+  "version": "1.0.0",
+  "description": "A customizable login form for React Native",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Noetic87/react-native-login-template.git"
+  },
+  "keywords": [
+    "React-Native",
+    "Authentication",
+    "Login_Form"
+  ],
+  "author": "Dnyanesh Lele",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Noetic87/react-native-login-template/issues"
+  },
+  "homepage": "https://github.com/Noetic87/react-native-login-template#readme"
+}
