@@ -1,0 +1,11 @@
+# React Native
+node_modules/
+npm-debug.log
+yarn-error.log
+.expo/
+.expo-shared/
+android/app/build/
+ios/build/
+.idea/
+.vscode/
+.env
